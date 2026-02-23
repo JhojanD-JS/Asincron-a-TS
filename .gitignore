@@ -1,3 +1,7 @@
 node_modules/
 .DS_Store
 .env
+app_ejemplo/node_modules/
+app_ejemplo/.env
+app_ejemplo/chat_history.json
+npm-debug.log*
